@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+*.pyc
+logs/*.log
+logs/alert.flag
+logs/secret.key
+backup/
